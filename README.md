@@ -37,4 +37,4 @@ The objective of this project is to develop a regression model that predicts foo
 
 ## Technologies Used
 
-Python | Pandas | NumPy | Matplotlib | Seaborn | Scikit-learn | PyTorch | Jupyter Notebook
+Python | Pandas | NumPy | Matplotlib | Seaborn | Scikit-learn | PyTorch | Google Colab
